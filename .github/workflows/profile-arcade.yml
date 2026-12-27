@@ -1,0 +1,86 @@
+name: Refresh profile arcade
+
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile-arcade.yml
+      - scripts/render_stats.py
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-arcade
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - name: Generate animated contribution graph
+        uses: abozanona/pacman-contribution-graph@bc7765a57df09cd9ad4fafa082319d91fbc6bd68
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ github.token }}
+          games: pacman
+      - name: Render statistics from public repositories
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/render_stats.py
+      - name: Validate all graphics
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          for name in ("pacman-contribution-graph.svg", "pacman-contribution-graph-dark.svg", "arcade-stats.svg"):
+              path = Path("dist") / name
+              assert path.stat().st_size > 500, name
+              assert ET.parse(path).getroot().tag == "{http://www.w3.org/2000/svg}svg", name
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: profile-artwork
+          path: |
+            dist/pacman-contribution-graph.svg
+            dist/pacman-contribution-graph-dark.svg
+            dist/arcade-stats.svg
+          if-no-files-found: error
+          retention-days: 1
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: profile-artwork
+          path: /tmp/profile-artwork
+      - name: Publish graphics to output branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git show-ref --verify --quiet refs/remotes/origin/output; then
+            git switch -c output --track origin/output
+          else
+            git switch --orphan output
+          fi
+          cp /tmp/profile-artwork/{pacman-contribution-graph.svg,pacman-contribution-graph-dark.svg,arcade-stats.svg} .
+          git add -- pacman-contribution-graph.svg pacman-contribution-graph-dark.svg arcade-stats.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh profile artwork"
+            git push -u origin output
+          fi
