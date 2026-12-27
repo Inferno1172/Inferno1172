@@ -53,3 +53,8 @@ co-founder of FallBack, working on privacy-first eldercare technology.
     <img src="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/github-snake.svg?v=2" width="860" alt="Animated snake moving through my GitHub contribution history">
   </picture>
 </p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/activity-monthly-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/activity-monthly.svg"><img src="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/activity-monthly.svg" width="410" height="188" alt="Monthly visible GitHub contribution counts over twelve calendar months"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/activity-rhythm-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/activity-rhythm.svg"><img src="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/activity-rhythm.svg" width="410" height="188" alt="GitHub contributions, active days, longest streak, and weekday activity"></picture>
+</p>
