@@ -7,11 +7,7 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/pacman-contribution-graph.svg">
-    <img src="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/pacman-contribution-graph-dark.svg" width="860" alt="Pac-Man animation playing through my GitHub contribution history">
-  </picture>
+  <img src="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/pacman-contribution-graph-dark.svg" width="860" alt="Pac-Man animation playing through my public GitHub contribution history">
 </p>
 
 <p align="center">
