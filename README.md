@@ -1,7 +1,5 @@
 ## hey, i'm moiz.
 
-currently exploring deep learning, MLOps and LLMs.
-
 ### tech stack
 <p align="center">
   <picture>
@@ -15,8 +13,8 @@ currently exploring deep learning, MLOps and LLMs.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/github-snake.svg">
-    <img src="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/github-snake.svg" width="860" alt="Animated snake moving through my GitHub contribution history">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/github-snake-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/github-snake.svg?v=2">
+    <img src="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/github-snake.svg?v=2" width="860" alt="Animated snake moving through my GitHub contribution history">
   </picture>
 </p>
