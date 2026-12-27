@@ -1,23 +1,27 @@
-# Moiz Khambhati
+<p align="center">
+  <img src="./assets/arcade-header.svg" width="860" alt="Inferno1172 — Moiz Khambhati. Mostly machine learning, sometimes other things.">
+</p>
 
-Applied AI & Analytics student at Singapore Polytechnic. I enjoy building practical machine learning systems, exploring data and developing software that solves real problems.
+<p align="center">
+  <a href="https://github.com/Inferno1172/breach-cyber-defence-game"><strong>BREACH</strong></a> · BuildingBloCS 2026 CSIT Track Winner
+</p>
 
-**Focus:** applied AI, data analytics and software engineering  
-**Tools:** Python, TensorFlow, scikit-learn, pandas, JavaScript, Node.js, PostgreSQL
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/pacman-contribution-graph.svg">
+    <img src="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/pacman-contribution-graph-dark.svg" width="860" alt="Pac-Man animation playing through my GitHub contribution history">
+  </picture>
+</p>
 
-## Selected work
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/arcade-stats.svg" width="860" alt="GitHub activity, public project count and primary repository languages">
+</p>
 
-| Project | Focus |
-| --- | --- |
-| [BREACH](https://github.com/Inferno1172/breach-cyber-defence-game) | Real-time multiplayer cybersecurity simulation · BuildingBloCS 2026 CSIT track winner |
-| [Pendulum reinforcement learning](https://github.com/Inferno1172/pendulum-reinforcement-learning) | Deep Q-network control under different gravity conditions |
-| [EMNIST character classification](https://github.com/Inferno1172/emnist-character-classification) | CNN-based handwritten character recognition with a Gradio demo |
-| [Pizza review sentiment analysis](https://github.com/Inferno1172/pizza-review-sentiment-analysis) | Multilingual sentiment classification with recurrent neural networks |
-| [Singapore graduate employment analysis](https://github.com/Inferno1172/singapore-graduate-employment-analysis) | Employment, salary and industry trends across computing and non-computing fields |
-| [Space Explorers](https://github.com/Inferno1172/space-explorers-wellness-app) | Full-stack gamified wellness platform built with Express and Supabase |
+<p align="center">
+  <img src="./assets/tech-inventory.svg" width="860" alt="Technical inventory: Python, TensorFlow, Keras, scikit-learn, Transformers, OpenAI, Claude Code; SQL, pandas, NumPy, Tableau, Jupyter, PostgreSQL; JavaScript, TypeScript, React, Next.js, Node.js, Express, HTML, CSS; Git, GitHub, Docker, Supabase, MongoDB, ESP32, mmWave radar">
+</p>
 
-## Explore my projects
-
-- **Machine learning:** [machine fault classification](https://github.com/Inferno1172/factory-machine-fault-classification), [housing price regression](https://github.com/Inferno1172/housing-price-regression), [customer segmentation](https://github.com/Inferno1172/customer-segmentation-clustering), [utility forecasting](https://github.com/Inferno1172/utility-consumption-forecasting), [CIFAR-10 generative modelling preparation](https://github.com/Inferno1172/cifar10-gan-vae-image-generation)
-- **Data analysis and visualisation:** [LinkedIn job postings](https://github.com/Inferno1172/linkedin-job-postings-analysis), [Singapore housing](https://github.com/Inferno1172/singapore-housing-tableau-analysis)
-- **Web development:** [ZeroWaste](https://github.com/Inferno1172/zero-waste-awareness-website), [MindEase](https://github.com/Inferno1172/mindease-mental-health-website)
+<p align="center">
+  <sub><a href="https://github.com/Inferno1172?tab=repositories">projects</a> · <a href="https://github.com/abozanona/pacman-contribution-graph">contribution arcade</a> · updated daily</sub>
+</p>
