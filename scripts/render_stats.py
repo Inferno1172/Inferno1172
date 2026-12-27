@@ -42,7 +42,7 @@ if os.environ.get("GH_TOKEN"):
         calendar = None
 
 languages = Counter(r["language"] or "Unclassified" for r in repos)
-counts = languages.most_common(3)
+counts = languages.most_common(4 if len(languages) <= 4 else 3)
 other = len(repos) - sum(n for _, n in counts)
 if other:
     counts.append(("Other", other))
@@ -60,7 +60,7 @@ parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 168" role="im
 if calendar is not None:
     activity = calendar["totalContributions"]
     active_days = sum(day["contributionCount"] > 0 for week in calendar["weeks"] for day in week["contributionDays"])
-    metrics = [(24, "CONTRIBUTIONS", activity, colors[0]),
+    metrics = [(24, "PUBLIC CONTRIBUTIONS", activity, colors[0]),
                (174, "ACTIVE DAYS", active_days, colors[1]),
                (324, "PROJECT REPOS", len(repos), colors[2])]
 else:
@@ -71,7 +71,7 @@ for x, label, value, color in metrics:
     parts += [f'<text x="{x}" y="92" font-weight="700" font-size="38" fill="{color}">{value:,}</text>',
               f'<text x="{x}" y="114" font-size="11" fill="#b5c0de">{label}</text>']
 if calendar is not None:
-    parts.append('<text x="24" y="141" font-size="10" fill="#8795bb">ACTIVITY · LAST 12 MONTHS</text>')
+    parts.append('<text x="24" y="141" font-size="10" fill="#8795bb">PUBLIC ACTIVITY · LAST 12 MONTHS</text>')
 parts += ['<path d="M465 61V145" stroke="#263b75"/>',
           '<text x="488" y="73" font-size="11" font-weight="700" fill="#c8d5fa">REPOSITORY LANGUAGE MIX</text>']
 x = 488
