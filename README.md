@@ -2,7 +2,7 @@
 
 co-founder of [FallBack](https://www.instagram.com/fallback.health/), working on privacy-first eldercare technology.
 
-<a href="https://www.linkedin.com/in/moizkhambhati/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Inferno1172/Inferno1172/main/assets/social/linkedin-dark.svg"><img src="./assets/social/linkedin-light.svg" width="187" height="32" alt="Connect on LinkedIn"></picture></a>
+<a href="https://www.linkedin.com/in/moizkhambhati/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Inferno1172/Inferno1172/main/assets/social/linkedin-dark.svg?v=2"><img src="https://raw.githubusercontent.com/Inferno1172/Inferno1172/main/assets/social/linkedin-light.svg?v=2" width="187" height="32" alt="Connect on LinkedIn"></picture></a>
 
 
 ### tech stack
