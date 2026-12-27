@@ -1,4 +1,4 @@
 ## Asset credits
 
-- `stack-light.svg` and `stack-dark.svg`: custom technology logo layout, with logo paths sourced from [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0-1.0 project license; trademarks belong to their respective owners). Where a logo is unavailable, a typographic or geometric label is used.
-- Contribution snake: generated with [Platane/snk](https://github.com/Platane/snk), refreshed daily by GitHub Actions.
+- Technology badges: custom layout with original vector logos from [Devicon](https://github.com/devicons/devicon) (MIT; see `DEVICON-LICENSE.txt`) and [Simple Icons v11.15.0](https://github.com/simple-icons/simple-icons/tree/11.15.0) (CC0-1.0). All trademarks belong to their respective owners. SQL and mmWave radar use generic database and radar symbols rather than product logos.
+- Contribution snake: generated with [Platane/snk](https://github.com/Platane/snk), with a custom in-bounds path refinement and daily GitHub Actions refresh.
