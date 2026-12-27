@@ -1,4 +1,4 @@
-name: Refresh contribution snake
+name: Refresh profile activity
 
 on:
   schedule:
@@ -9,6 +9,7 @@ on:
     paths:
       - .github/workflows/profile-arcade.yml
       - scripts/refine_snake.py
+      - scripts/render_activity.py
 
 permissions:
   contents: read
@@ -35,12 +36,16 @@ jobs:
             dist/github-snake-dark.svg?palette=github-dark&color_snake=%23a78bfa
       - name: Refine snake path and trim empty canvas
         run: python3 scripts/refine_snake.py dist/github-snake.svg dist/github-snake-dark.svg
+      - name: Render profile activity dashboard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/render_activity.py
       - name: Validate all graphics
         run: |
           python3 - <<'PY'
           from pathlib import Path
           import xml.etree.ElementTree as ET
-          for name in ("github-snake.svg", "github-snake-dark.svg"):
+          for name in ("github-snake.svg", "github-snake-dark.svg", "activity-monthly.svg", "activity-monthly-dark.svg", "activity-rhythm.svg", "activity-rhythm-dark.svg"):
               path = Path("dist") / name
               assert path.stat().st_size > 500, name
               assert ET.parse(path).getroot().tag == "{http://www.w3.org/2000/svg}svg", name
@@ -51,6 +56,10 @@ jobs:
           path: |
             dist/github-snake.svg
             dist/github-snake-dark.svg
+            dist/activity-monthly.svg
+            dist/activity-monthly-dark.svg
+            dist/activity-rhythm.svg
+            dist/activity-rhythm-dark.svg
           if-no-files-found: error
           retention-days: 1
   publish:
@@ -77,9 +86,9 @@ jobs:
           else
             git switch --orphan output
           fi
-          cp /tmp/profile-artwork/{github-snake.svg,github-snake-dark.svg} .
+          cp /tmp/profile-artwork/{github-snake.svg,github-snake-dark.svg,activity-monthly.svg,activity-monthly-dark.svg,activity-rhythm.svg,activity-rhythm-dark.svg} .
           git rm -f --ignore-unmatch pacman-contribution-graph.svg pacman-contribution-graph-dark.svg arcade-stats.svg
-          git add -- github-snake.svg github-snake-dark.svg
+          git add -- github-snake.svg github-snake-dark.svg activity-monthly.svg activity-monthly-dark.svg activity-rhythm.svg activity-rhythm-dark.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh profile artwork"
             git push -u origin output
