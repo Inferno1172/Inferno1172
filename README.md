@@ -5,7 +5,7 @@
   <img src="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/header-light.svg" alt="hey, im moiz!">
 </picture>
 
-co-founder of [FallBack](https://www.instagram.com/fallback.health/), working on privacy-first eldercare technology.
+founder of [FallBack](https://www.instagram.com/fallback.health/), working on privacy-first eldercare technology.
 
 <a href="https://www.linkedin.com/in/moizkhambhati/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/link-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/link-linkedin-light.svg" alt="linkedin"></picture></a>
 <a href="https://www.instagram.com/moizhk.1/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/link-instagram-dark.svg"><img src="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/link-instagram-light.svg" alt="instagram"></picture></a>
