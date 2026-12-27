@@ -1,3 +1,13 @@
+### contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/github-snake.svg">
+    <img src="https://raw.githubusercontent.com/Inferno1172/Inferno1172/output/github-snake.svg" width="860" alt="Animated snake moving through my GitHub contribution history">
+  </picture>
+</p>
+
 ### tech stack
 
 <p align="center">
